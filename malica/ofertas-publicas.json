@@ -1,5 +1,15 @@
 [
   {
+    "id": "shopee:1167191968.41628916751",
+    "titulo": "Vestido Infantil Luxo Premium Menina",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mmn941fatkp0c1",
+    "preco": 36.9,
+    "preco_anterior": 55.07,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/W8oJgBd82",
+    "atualizado_em": "2026-12-09T20:32:18.077-03:00"
+  },
+  {
     "id": "shopee:339109987.58266000553",
     "titulo": "Kit Body Saia e Bori Alcinha 6 peças Bebê Menina Moda Infantil Bory Liso e Estampado Malha Algodão",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mrrstjvoucqt26",
@@ -1888,15 +1898,5 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/4LLYEp77OV",
     "atualizado_em": "2026-12-08T08:35:22.899-03:00"
-  },
-  {
-    "id": "shopee:1660868020.58200017477",
-    "titulo": "Bolero Infantil Lindo Festa Casaco Inverno Casual Longa Blusinha Casamento Casaquinho",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-motz4wttfqbp81",
-    "preco": 32.25,
-    "preco_anterior": 75,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/2LaTr8Nw3T",
-    "atualizado_em": "2026-12-08T08:27:09.743-03:00"
   }
 ]
