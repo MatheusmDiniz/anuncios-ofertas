@@ -1,5 +1,15 @@
 [
   {
+    "id": "shopee:1045085918.23693223002",
+    "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lz575a3eoft2f3",
+    "preco": 47.99,
+    "preco_anterior": 71.63,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/8KrpkgHMYR",
+    "atualizado_em": "2026-12-13T20:11:40.522-03:00"
+  },
+  {
     "id": "shopee:1123144676.19099590678",
     "titulo": "Almofada para Pescoço Bebe Conforto fofinha Apoio de Cabeça 100% Algodão",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2jacf0qwox2f",
@@ -1918,15 +1928,5 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/9pgbALQdHT",
     "atualizado_em": "2026-12-12T08:18:23.152-03:00"
-  },
-  {
-    "id": "shopee:435692544.21058201621",
-    "titulo": "Kit 3 Macacões Bebê Amore Vira Pé Zíper Mais Vendidos Menino 100% Algodão",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mv502n2hpermc6",
-    "preco": 67.99,
-    "preco_anterior": 99.99,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/2LaX2dVc1x",
-    "atualizado_em": "2026-12-12T08:10:17.770-03:00"
   }
 ]
