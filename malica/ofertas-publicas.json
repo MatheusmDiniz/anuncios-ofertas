@@ -1,5 +1,15 @@
 [
   {
+    "id": "shopee:1617614922.58212918618",
+    "titulo": "linha dente tubarão fio 4",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mpqo4vcp2bk137",
+    "preco": 20,
+    "preco_anterior": 28.99,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/9V3lMLLgLg",
+    "atualizado_em": "2026-12-14T08:44:06.286-03:00"
+  },
+  {
     "id": "shopee:407985874.58257197051",
     "titulo": "Kit Skin Care Completo Algodão doce Infantil Bio Instinto 3 itens",
     "imagem": "https://cf.shopee.com.br/file/br-11134211-820me-mvtno2wpq77n3c",
@@ -1178,15 +1188,5 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/4Vf1hmhgyP",
     "atualizado_em": "2026-12-12T20:51:27.310-03:00"
-  },
-  {
-    "id": "shopee:354846842.8159980689",
-    "titulo": "Capa Plástica Trocador Americano Cômoda Várias Cores-barato",
-    "imagem": "https://cf.shopee.com.br/file/199783a7595bf7fb1fc03c873c92e831",
-    "preco": 23.63,
-    "preco_anterior": 47.26,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/6VQ9dc4F5D",
-    "atualizado_em": "2026-12-12T20:43:21.785-03:00"
   }
 ]
