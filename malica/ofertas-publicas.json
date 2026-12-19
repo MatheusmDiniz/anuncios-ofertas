@@ -1,5 +1,15 @@
 [
   {
+    "id": "shopee:1499561952.23098322636",
+    "titulo": "Tenis Infantil Meninos Jogger Escolar Casual Camurça",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7hxinkojxde18",
+    "preco": 44.51,
+    "preco_anterior": 79.48,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/5frDNDbYf9",
+    "atualizado_em": "2026-12-19T08:54:09.148-03:00"
+  },
+  {
     "id": "shopee:1307843023.23193726165",
     "titulo": "Brinquedo Bancadinha com Martelo e Pinos Geométricos Educativo, Criativo e Interativo para Crianças",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-moo7re11to1x5b",
@@ -1158,15 +1168,5 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/4B2NCYGZiA",
     "atualizado_em": "2026-12-17T20:59:15.625-03:00"
-  },
-  {
-    "id": "shopee:1915310094.58268186789",
-    "titulo": "Boné Infantil Touca de Banho com Coroa Impermeável Chapéu para Criança",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82591-mt5oas08gglj90",
-    "preco": 15.99,
-    "preco_anterior": 33.31,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/9pgjwx48YS",
-    "atualizado_em": "2026-12-17T20:51:02.048-03:00"
   }
 ]
