@@ -1,5 +1,15 @@
 [
   {
+    "id": "shopee:287750271.23597064944",
+    "titulo": "Camisa Básica Polo Infantil",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-moseusytghz7d9",
+    "preco": 37.99,
+    "preco_anterior": 60.3,
+    "loja": "Shopee",
+    "link": "https://s.shopee.com.br/6Anf8DOMSd",
+    "atualizado_em": "2026-12-26T08:11:52.893-03:00"
+  },
+  {
     "id": "shopee:859524128.52714613108",
     "titulo": "Kit 6 Peças Conjunto Bebê Menina (3 Body Manga Longa + 3 Calça) 100% Algodão RN ao GG Estampado",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqzksqu94wsle6",
@@ -1178,15 +1188,5 @@
     "loja": "Shopee",
     "link": "https://s.shopee.com.br/5Av58uuQpD",
     "atualizado_em": "2026-12-24T20:12:28.574-03:00"
-  },
-  {
-    "id": "shopee:728495091.16933947085",
-    "titulo": "Saiote de volume Armação Infantil Ánagua Para Vestidos Para Meninas 1e 2 Camadas",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mtb4l09lw0ld09",
-    "preco": 44,
-    "preco_anterior": 72.13,
-    "loja": "Shopee",
-    "link": "https://s.shopee.com.br/3BA18mbaEf",
-    "atualizado_em": "2026-12-24T20:04:21.745-03:00"
   }
 ]
